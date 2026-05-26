@@ -1,0 +1,3 @@
+{
+  "extends": "@weather-template/config/tsconfig.base.json"
+}
